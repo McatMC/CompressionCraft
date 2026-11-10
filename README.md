@@ -4,16 +4,7 @@
 
 ## 下载
 
-点击这里下载 CompressionCraft: [下载 CompressionCraft](https://builds.guizhanss.net/SlimefunGuguProject/CompressionCraft/master)
-
-<p align="center">
-  <a href="https://github.com/SlimefunGuguProject/CompressionCraft/actions/workflows/maven.yml">
-    <img src="https://github.com/SlimefunGuguProject/CompressionCraft/actions/workflows/maven.yml/badge.svg" alt="Java CI"/>
-  </a>
-  <a href="https://builds.guizhanss.net/SlimefunGuguProject/CompressionCraft/master">
-    <img src="https://builds.guizhanss.net/f/SlimefunGuguProject/CompressionCraft/master/badge.svg" alt="Build status"/>
-  </a>
-</p>
+[下载 CompressionCraft](https://resources.guizhanss.com/plugin/CompressionCraft)
 
 ## 机器
 
