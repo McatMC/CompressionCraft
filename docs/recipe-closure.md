@@ -20,7 +20,7 @@ python tools/check_recipes.py --baseline /path/to/compression-recipes.json \
 
 输出 `compression-recipes.json`、`item-names.json`、`name-changes.json`，供 Wiki 和全量目录同步。`item-names.json` 包含全部 318 项；相比本轮初始注册表，222 项采用既有汉化，另将六级解压机从“压缩机”纠正为“解压机”，共 228 项名称变化。第一季 JEI 搜索包不增加 S2 项目。
 
-## 隔离服验收
+## 测试服验收
 
 在已开放 S2 的测试环境给解压机供电，依次测试以下六个系列。使用 `/sf give 玩家名 JC_OAK_PLANKS_6 1` 等命令取得样品；把系列名依次换成 `BIRCH`、`SPRUCE`、`DARK_OAK`、`JUNGLE`、`ACACIA`。
 
@@ -31,8 +31,8 @@ python tools/check_recipes.py --baseline /path/to/compression-recipes.json \
 
 ## 本次运行验收
 
-整合服实际运行已逐一验证六种第 1 重木板均以 1:8 解压，输入只扣一次；受 S2 产出锁定影响，当前层级没有执行回压和高阶解压。实际注册全集包含六级压缩机与六级解压机各 306 条，3672 条输入/输出/数量/速度换算均与源码一致。运行证据在 `tiangong/deploy/update-20261204/compressioncraft/runtime-registration-check.json` 与 `addon-checks/runtime-compression.jsonl`。
+测试服实际运行已逐一验证六种第 1 重木板均以 1:8 解压，输入只扣一次；受 S2 产出锁定影响，当前层级没有执行回压和高阶解压。实际注册全集包含六级压缩机与六级解压机各 306 条，3672 条输入/输出/数量/速度换算均与源码一致。
 
 ## 恢复源码时保留已有工作
 
-基线为旧审计提交 `f8d8f1a`。构建沿用 `assemble/addons-build/CompressionCraft` 的 Paper 仓库地址和 Slimefun Gugu `2025.1` 依赖；中文名称与说明恢复自 `guide/CompressionCraft` 的既有版本。本次新增的功能代码仅为解压机的 36 条配方。
+基线为旧审计提交 `f8d8f1a`。构建沿用此前天工版的 Paper 仓库地址和 Slimefun Gugu `2025.1` 依赖；中文名称与说明恢复自此前天工版的既有汉化。本次新增的功能代码仅为解压机的 36 条配方。
